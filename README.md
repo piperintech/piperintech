@@ -1,4 +1,4 @@
-### Hi, I'm Manuela
+### Hi, I'm Manuela. I make technology feel human.
 
 I'm a product manager who builds bilingual AI and automation for real customers. Right now that's claims at an auto insurer in Texas, where a 20-minute phone call became a form that files itself.
 
